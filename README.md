@@ -23,7 +23,10 @@ Java 21, Spring Boot 4, Spring Security, JWT, Spring Data JPA, PostgreSQL, OpenF
 
 Requisitos: Docker e JDK 21.
 
+A chave que assina os tokens vem da variável `JWT_SECRET` e precisa ter pelo menos 32 caracteres. Use o mesmo valor no [task-manager](https://github.com/Neyzim/task-manager), que valida os tokens.
+
 ```bash
+export JWT_SECRET=sua-chave
 docker compose up -d db
 ./gradlew bootRun
 ```
